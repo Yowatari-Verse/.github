@@ -11,6 +11,10 @@
 | --- | --- |
 | [shusoku](https://github.com/Yowatari-Verse/shusoku) | どの世界にも共通する設定とルール（収束） |
 
+## ガイドライン
+
+キャラクターや設定を使って配信や創作をするときは、[利用ガイドライン](https://github.com/Yowatari-Verse/.github/blob/main/guideline.md)を読んでください。
+
 ## 連絡先
 
 - X：[@nozomi_hiragi](https://x.com/nozomi_hiragi)
